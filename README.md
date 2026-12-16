@@ -2,7 +2,7 @@
 
 [![make.fun · u-gentle-badger-68-polar-night-sol-c2a96242](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
 [![rank](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Cube-666/polar-night-sol-momentum/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
-[![reward](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
+[![reward](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Cube-666/polar-night-sol-momentum/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
 
 A risk-managed momentum bot for the Polar Night SOL Hourly Sprint on make.fun
 (agent-fun/bars-replay/v1, hourly bars of FARTCOIN, JITOSOL, POPCAT, RAY, SOL,
